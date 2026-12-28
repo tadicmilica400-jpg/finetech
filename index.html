@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<link rel="icon" href="data:,">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FineTech | Pametni Beograd · Rezultati</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="src/style.css">
+<link rel="stylesheet" href="results.css">
+</head>
+<body>
+<header class="bar">
+  <button class="brand" data-go="overview">FineTech</button>
+  <nav id="nav" aria-label="Sekcije"></nav>
+  <button id="present" title="Taster P">Prezentacija</button>
+</header>
+<main id="main"></main>
+<footer class="steps" id="steps">
+  <button id="prev" aria-label="Prethodni korak">‹</button>
+  <div id="dots"></div>
+  <strong id="step-title"></strong>
+  <span id="elapsed" title="Vreme od početka prezentacije"></span>
+  <button id="next" aria-label="Sledeći korak">›</button>
+  <button id="leave">Izađi</button>
+</footer>
+<div id="tip" role="status"></div>
+<noscript>Za prikaz je potreban JavaScript.</noscript>
+<script src="metrics.js"></script>
+<script src="src/charts.js"></script>
+<script src="src/map.js"></script>
+<script src="results.js"></script>
+<script src="src/sections.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>

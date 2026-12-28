@@ -1,0 +1,40 @@
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem;padding-right:2.4rem}
+.hero .words{width:auto}
+.hero .osm,.hero canvas{display:none}
+.duration-panel{display:flex;flex-direction:column;align-items:stretch;gap:.75rem;text-align:left;color:white;background:#12374d;padding:1.7rem 2rem;border-radius:.8rem}
+.duration-panel strong{font-size:2.5rem;line-height:1.05;letter-spacing:-.04em}
+.duration-panel .eyebrow,.duration-panel .more{color:#92f2d9;font-size:.95rem;font-weight:500}
+.eyebrow{text-transform:uppercase;letter-spacing:.09em}
+.duration-panel:hover,.duration-panel:focus-visible{background:#18445c}
+.duration-row{display:grid;grid-template-columns:1fr auto;gap:.36rem}
+.duration-row .track{grid-column:1/-1;background:#ffffff22;height:.64rem;border-radius:.16rem;overflow:hidden}
+.duration-row i{background:#b9cbd3;display:block;height:100%}
+.duration-row:nth-last-child(2) i{background:#67e5be}
+.duration-row b{font-variant-numeric:tabular-nums}
+.more{padding-top:.35rem}
+.rank-panel{display:flex;flex-direction:column;gap:1rem;padding:1.4rem;background:#fff;border-radius:.5rem}
+.rank-titles,.ranks{display:grid;grid-template-columns:31% 38% 31%;align-items:stretch}
+.rank-titles strong:last-child{grid-column:3}
+.ranks{flex:1;min-height:13rem}
+.ranks svg{height:100%;width:100%;min-height:0;align-self:center}
+.ranks ol{display:flex;flex-direction:column;list-style:none}
+.ranks li{flex:1;display:flex;align-items:center;gap:.6rem;font-size:1.1rem}
+.ranks b{display:grid;place-items:center;border:2px solid var(--accent);border-radius:50%;width:1.85rem;height:1.85rem;flex:none}
+@media(max-width:900px){.hero{display:flex;flex-direction:column;padding:1rem;gap:.6rem}.duration-panel{width:100%}.ranks li{font-size:.85rem}.rank-panel{padding:.6rem}.hero h1 i{white-space:normal}.hero .words{width:100%}}
+
+@media(max-width:900px){
+  .head .seg,.head .field{max-width:100%;flex-wrap:wrap}
+  .head .tabs{row-gap:.35rem}
+  #risk .head .tabs button{padding-inline:.12rem}
+  .grid,.card,.head,.report,.rank-panel{min-width:0}
+  .report table{display:block;max-width:100%;overflow-x:auto}
+  .hero .what,.hero .sub{font-size:1.1rem}
+  .duration-panel{padding:1.35rem}
+  .bar nav{flex-wrap:wrap;height:auto;gap:0 1rem;justify-content:flex-start}
+  .bar nav button{font-size:1rem;padding:.5rem 0}
+  .card header{flex-wrap:wrap}
+  .card header .seg{max-width:100%;flex-wrap:wrap}
+  .card.big{overflow:auto}
+  .steps{gap:.4rem;padding-inline:.5rem}
+  #dots{display:none}
+}
